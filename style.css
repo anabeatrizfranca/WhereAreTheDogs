@@ -2527,3 +2527,108 @@ body h3 span {
     opacity: 0.65;
     cursor: not-allowed;
 }
+
+
+/* CAMPAIGN VIDEO */
+.campaign-video-section {
+    background: #080808;
+    color: #fff;
+    padding: clamp(50px, 7vw, 90px) 24px;
+}
+
+.campaign-video-section h2 {
+    font-family: "League Spartan", sans-serif;
+    font-size: clamp(36px, 5vw, 60px);
+    font-weight: 900;
+    margin: 0 0 30px;
+}
+
+.campaign-video-section h2 span {
+    color: #e50918;
+}
+
+.campaign-video-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #171717;
+    overflow: hidden;
+}
+
+.campaign-video-wrapper iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.campaign-video-copy {
+    max-width: 900px;
+    margin: 30px auto 0;
+    font-size: 17px;
+    line-height: 1.7;
+    color: #ddd;
+}
+
+.campaign-video-copy strong {
+    color: #fff;
+}
+
+.video-share-message {
+    font-weight: 700;
+}
+
+/* EUROGROUP FOR ANIMALS QUOTE */
+.expert-quote-section {
+    background: #f4f1ef;
+    color: #101010;
+    padding: clamp(50px, 7vw, 85px) 24px;
+}
+
+.expert-quote {
+    max-width: 1000px;
+    margin: 0 auto;
+    border-left: 5px solid #e50918;
+    padding: 10px 0 10px 32px;
+}
+
+.expert-quote .quote-mark {
+    color: #e50918;
+    font-family: Georgia, serif;
+    font-size: 70px;
+    line-height: 1;
+}
+
+.expert-quote p {
+    font-size: clamp(19px, 2.2vw, 25px);
+    line-height: 1.55;
+    font-weight: 600;
+    margin: 5px 0 28px;
+}
+
+.expert-quote footer {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    font-size: 14px;
+}
+
+.expert-quote footer strong {
+    font-size: 17px;
+}
+
+.expert-quote footer span {
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .expert-quote {
+        padding-left: 20px;
+    }
+
+    .campaign-video-copy {
+        font-size: 15px;
+    }
+}
+

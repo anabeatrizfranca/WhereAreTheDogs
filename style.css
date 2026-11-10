@@ -2633,26 +2633,63 @@ body h3 span {
 }
 
 
-/* ACTION 05 - WILD AT LIFE */
-.wild-at-life-brand {
+/* VIDEO CREDITS AND ACKNOWLEDGEMENTS */
+.video-credits-section {
+    background: #ffffff;
+    color: #101010;
+    padding: clamp(45px, 6vw, 75px) 24px;
+}
+
+.video-credits-copy {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.video-credits-copy p {
+    font-size: 16px;
+    line-height: 1.75;
+    margin: 0 0 16px;
+    color: #333333;
+}
+
+.video-credits-copy strong {
+    color: #101010;
+}
+
+.video-credits-copy a {
+    color: #e50918;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.wild-at-life-logo-link {
     display: flex;
-    align-items: center;
     justify-content: center;
-    background: #fff;
-    padding: 22px;
-    margin: 24px 0;
-    border-radius: 4px;
+    align-items: center;
+    max-width: 320px;
+    min-height: 130px;
+    margin: 35px auto 0;
+    padding: 20px;
+    background: #ffffff;
 }
 
 .wild-at-life-logo {
     display: block;
-    width: min(100%, 240px);
-    max-height: 120px;
+    width: 100%;
+    max-width: 260px;
+    max-height: 130px;
     object-fit: contain;
 }
 
-.wild-at-life-brand + p {
-    margin-bottom: 24px;
+@media (max-width: 600px) {
+    .video-credits-copy p {
+        font-size: 15px;
+    }
+
+    .wild-at-life-logo-link {
+        max-width: 260px;
+    }
 }
 
 

@@ -2632,3 +2632,27 @@ body h3 span {
     }
 }
 
+
+/* ACTION 05 - WILD AT LIFE */
+.wild-at-life-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    padding: 22px;
+    margin: 24px 0;
+    border-radius: 4px;
+}
+
+.wild-at-life-logo {
+    display: block;
+    width: min(100%, 240px);
+    max-height: 120px;
+    object-fit: contain;
+}
+
+.wild-at-life-brand + p {
+    margin-bottom: 24px;
+}
+
+

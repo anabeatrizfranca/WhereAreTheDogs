@@ -2769,3 +2769,227 @@ body h3 span {
 }
 
 
+
+
+/* UPDATED DEMAND LETTER DIRECTORY — six sections, text-only contacts */
+.header-wordmark { display:flex; flex-direction:column; align-items:flex-start; gap:2px; line-height:1; }
+.header-wordmark-sub { display:block; font-family:"DM Sans",sans-serif; font-size:9px; font-weight:700; letter-spacing:.18em; color:#e50918; margin-top:5px; }
+.target-directory { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; margin-top:22px; }
+.target-directory .directory-intro { grid-column:1/-1; margin:0 0 4px; line-height:1.7; color:inherit; }
+.target-directory .target-group { min-width:0; padding:22px; border:1px solid rgba(255,255,255,.16); border-radius:12px; background:rgba(255,255,255,.035); }
+.target-directory .target-group h4 { margin:0 0 16px; font-family:"League Spartan",sans-serif; font-size:19px; line-height:1.15; letter-spacing:.035em; color:#fff; }
+.target-directory .target-entry { padding:12px 0; border-top:1px solid rgba(255,255,255,.12); }
+.target-directory .target-entry strong { display:block; color:#fff; font-size:14px; line-height:1.45; }
+.target-directory .target-emails,.target-directory .target-note { margin:5px 0 0; color:#c5c5c5; font-size:13px; line-height:1.55; overflow-wrap:anywhere; }
+.target-directory .demand-letter-button { width:100%; min-height:48px; margin-top:16px; cursor:pointer; font:inherit; font-weight:800; }
+.directory-followup { margin:22px 0 0; line-height:1.7; }
+@media(max-width:760px) { .target-directory { grid-template-columns:1fr; } .target-directory .target-group { padding:18px; } }
+
+
+/* =====================================================
+   SEND DEMAND LETTER — OFFICIAL TARGET DIRECTORY
+   DARK RED DESIGN
+   ===================================================== */
+
+.target-directory {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    margin: 35px auto;
+}
+
+/* INTRODUCTION */
+
+.target-directory .directory-intro {
+    color: #b5b5b5;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+/* DIRECTORY CARDS */
+
+.target-directory .target-group {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    padding: 28px 30px;
+
+    background: linear-gradient(145deg, #171313, #0c0a0a);
+    border: 1px solid #382323;
+    border-left: 4px solid #b51f2b;
+    border-radius: 10px;
+
+    box-shadow:
+        0 8px 22px rgba(0, 0, 0, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.025);
+
+    transition: all 0.25s ease;
+}
+
+/* HOVER */
+
+.target-directory .target-group:hover {
+    transform: translateY(-3px);
+    border-color: #633039;
+    border-left-color: #e12b38;
+
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.55);
+}
+
+/* SECTION TITLE */
+
+.target-directory .target-group h4 {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 800;
+    line-height: 1.4;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+
+    margin: 0 0 20px;
+    padding-bottom: 16px;
+
+    border-bottom: 1px solid #42252a;
+}
+
+/* ORGANIZATION BLOCKS */
+
+.target-directory .target-entry {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+    padding: 13px 15px;
+    margin-bottom: 9px;
+
+    background: #201718;
+    border: 1px solid #392529;
+    border-radius: 6px;
+}
+
+/* ORGANIZATION NAME */
+
+.target-directory .target-entry strong {
+    display: block;
+    color: #f2e9e9;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+/* EMAIL ADDRESSES */
+
+.target-directory .target-emails {
+    color: #b99fa2;
+    font-family: "DM Sans", sans-serif;
+    font-size: 13px;
+    line-height: 1.8;
+
+    margin: 0;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+/* NOTES */
+
+.target-directory .target-note {
+    color: #b99fa2;
+    font-size: 13px;
+    line-height: 1.7;
+    margin: 4px 0 0;
+}
+
+/* SEND LETTER BUTTON */
+
+.target-directory .demand-letter-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 100%;
+    min-height: 49px;
+
+    margin-top: 18px;
+    padding: 14px 20px;
+
+    background: #a71925;
+    color: #ffffff;
+
+    border: 1px solid #c52a36;
+    border-radius: 5px;
+
+    font-family: "DM Sans", sans-serif;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    text-align: center;
+
+    cursor: pointer;
+
+    transition: all 0.25s ease;
+}
+
+.target-directory .demand-letter-button:hover {
+    background: #d32332;
+    border-color: #ed3a48;
+    transform: translateY(-2px);
+
+    box-shadow:
+        0 5px 16px rgba(190, 25, 40, 0.25);
+}
+
+.target-directory .demand-letter-button:active {
+    transform: translateY(0);
+}
+
+/* FOLLOW-UP TEXT */
+
+.directory-followup {
+    color: #b5a5a7;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-top: 25px;
+}
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 760px) {
+
+    .target-directory {
+        gap: 15px;
+        margin-top: 25px;
+    }
+
+    .target-directory .target-group {
+        padding: 21px 17px;
+    }
+
+    .target-directory .target-group h4 {
+        font-size: 16px;
+    }
+
+    .target-directory .target-entry {
+        padding: 12px;
+    }
+
+    .target-directory .target-entry strong {
+        font-size: 13px;
+    }
+
+    .target-directory .target-emails,
+    .target-directory .target-note {
+        font-size: 12px;
+    }
+
+    .target-directory .demand-letter-button {
+        min-height: 46px;
+        font-size: 11px;
+    }
+}
+

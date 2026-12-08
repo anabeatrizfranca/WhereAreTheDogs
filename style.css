@@ -2993,3 +2993,26 @@ body h3 span {
     }
 }
 
+/* ===== FIXES: font size and color ===== */
+.hero-stat { max-width: 680px; margin-bottom: 18px; font-size: 1.15rem; font-weight: 700; line-height: 1.55; letter-spacing: 0; }
+.hero-subheading { font-size: 1.05rem; line-height: 1.7; }
+.cop-content h2 { font-size: clamp(2.6rem, 6vw, 5rem); }
+.cop-content h2 span { display: block; margin-top: 16px; font-size: 0.55em; line-height: 1.1; }
+.action-hub > .content-container > p:not(.section-label),
+.action-panel > p,
+.target-directory .directory-intro,
+.action-panel .directory-followup { color: #4a4a4a; font-size: 1rem; line-height: 1.75; }
+.action-hub > .content-container > .action-intro { margin-bottom: 12px; font-weight: 700; }
+.action-hub > .content-container > .action-intro + p { margin-bottom: 40px; }
+
+/* ===== FIXES: black sections on mobile ===== */
+@media (max-width: 600px) {
+    .campaign-video-section { padding-inline: 0; }
+    .campaign-hero-content { padding-bottom: 120px; }
+    .cop-content h2 { font-size: clamp(2rem, 9vw, 3rem); overflow-wrap: break-word; }
+    .cop-point { grid-template-columns: 1fr; gap: 8px; }
+    .action-panel { padding: 20px 12px; }
+    .target-directory .target-group { padding: 18px 12px; }
+    .target-directory .target-entry { padding: 12px 10px; }
+    .target-directory .demand-letter-button { padding-inline: 10px; letter-spacing: 0.3px; }
+}

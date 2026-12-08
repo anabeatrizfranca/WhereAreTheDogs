@@ -645,7 +645,7 @@ Where Are the Dogs?  Campaign" data-recipients="office@four-paws.org,office@four
 <h3>FOR JOURNALISTS &amp; MEDIA OUTLETS</h3>
 <p>The campaign can provide further information about its evidence dossier, including legal documentation, shelter-related records, photographic material and eyewitness accounts.</p><p>We welcome enquiries from journalists, researchers and organisations seeking to investigate the situation and expose what is happening to community animals in Turkey.</p></div>
 </div>
-<form class="contact-form" id="contactForm">
+<form class="contact-form" id="contactForm" action="https://formspree.io/f/xpppnygb" method="POST">
 <h3>SEND AN INQUIRY</h3>
 <label for="fullName">Full name</label>
 <input autocomplete="name" id="fullName" name="fullName" placeholder="Your name" required="" type="text"/>
@@ -700,53 +700,6 @@ Where Are the Dogs?  Campaign" data-recipients="office@four-paws.org,office@four
 <span>THE WORLD MUST DEMAND ANSWERS</span>
 </div>
 </footer>
-<!-- COPY PAGE LINK -->
-<script>
-        const copyButton = document.getElementById("copyPageLink");
-        const copyFeedback = document.getElementById("copyFeedback");
-
-        if (copyButton && copyFeedback) {
-            copyButton.addEventListener("click", async () => {
-                try {
-                    await navigator.clipboard.writeText(window.location.href);
-                    copyFeedback.textContent = "Page link copied";
-                } catch (error) {
-                    copyFeedback.textContent =
-                        "Copy unavailable. Please copy the page URL manually.";
-                }
-            });
-        }
-
-        
-    </script>
-<script>
-/* SEND DEMAND LETTER — open a pre-filled Gmail draft */
-document.addEventListener("DOMContentLoaded", function () {
-    document.querySelectorAll(".demand-letter-button").forEach(function (button) {
-        button.addEventListener("click", function () {
-            const recipients = (button.dataset.recipients || "").trim();
-            const subject = button.dataset.subject || "";
-            const body = button.dataset.body || "";
-
-            if (!recipients || !subject || !body) {
-                alert("This demand letter is missing its recipient, subject or message.");
-                return;
-            }
-
-            // Gmail web compose avoids relying on a computer's default mail app.
-            const params = new URLSearchParams({
-                view: "cm",
-                fs: "1",
-                to: recipients,
-                su: subject,
-                body: body
-            });
-
-            window.location.href =
-                "https://mail.google.com/mail/?" + params.toString();
-        });
-    });
-});
-</script>
+<script src="./script.js"></script>
 </body>
 </html>

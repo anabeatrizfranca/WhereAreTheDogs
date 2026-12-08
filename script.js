@@ -66,16 +66,18 @@ document.addEventListener("DOMContentLoaded", function () {
                     headers: { Accept: "application/json" }
                 });
 
-                if (!response.ok) throw new Error("Submission failed.");
+                if (!response.ok) throw new Error("Submission failed: " + response.status);
 
                 inquiryFeedback.textContent =
                     "Your inquiry has been sent successfully. Thank you for contacting us!";
                 inquiryFeedback.classList.add("success");
                 contactForm.reset();
+                alert("Your message was sent successfully.");
             } catch (error) {
                 console.error(error);
                 inquiryFeedback.textContent = "Something went wrong. Please try again later.";
                 inquiryFeedback.classList.add("error");
+                alert("Something went wrong. Your message was not sent.");
             } finally {
                 submitButton.disabled = false;
                 submitButton.innerHTML = originalButtonText;
